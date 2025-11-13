@@ -1,0 +1,20 @@
+# Netflix Dataset Cleaning Summary
+
+**Dataset:** netflix_titles.csv  
+**Tool:** Python (Pandas)  
+**Script:** netflix_cleaning.py
+
+## Steps performed
+1. Loaded raw dataset.
+2. Filled missing 'country', 'director', 'rating' with 'Unknown' / 'Not Rated'.
+3. Dropped rows with null 'date_added' (33 rows).
+4. Removed duplicate rows.
+5. Standardized text columns: trimmed whitespace, title case for 'type' and 'country'.
+6. Replaced commas in 'listed_in' with semicolons.
+7. Converted 'date_added' to format dd-mm-yyyy.
+8. Renamed columns to lowercase and underscores.
+9. Ensured 'release_year' is integer.
+
+## Output
+- `netflix_cleaned.csv`: cleaned dataset
+- `netflix_cleaning.py`: script used
